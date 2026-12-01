@@ -14,8 +14,7 @@ const slides = [
       "Clear, evidence-informed nutrition education for a healthier relationship with food.",
     href: "/learn",
     action: "Explore learning",
-    image:
-      "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=2400&q=88",
+    image: "/images/hero-balanced-food.jpg",
     position: "center 52%",
   },
   {
@@ -25,8 +24,7 @@ const slides = [
       "Discover thoughtful guidance for balanced meals, natural ingredients, and everyday wellbeing.",
     href: "/learn",
     action: "Start learning",
-    image:
-      "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=2400&q=88",
+    image: "/images/hero-healthy-meal.jpg",
     position: "center 48%",
   },
   {
@@ -36,8 +34,7 @@ const slides = [
       "Join a wellness ecosystem that makes healthy-living education accessible and rewarding.",
     href: "/orgdiet-token",
     action: "Discover ORGDIET",
-    image:
-      "https://images.unsplash.com/photo-1761839257946-4616bcfafec7?auto=format&fit=crop&w=2400&q=88",
+    image: "/images/hero-community-wellness.jpg",
     position: "center 50%",
   },
 ];

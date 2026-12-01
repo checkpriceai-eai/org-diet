@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "ORGDIET Token",
+  title: "ORGDIET Token Utility & Ecosystem",
   description:
-    "Learn how the ORGDIET token supports premium learning access, subscriber rewards, referrals, and the Organic Diet ecosystem on Solana.",
+    "Explore the ORGDIET token on Solana, including its supply, premium learning access, subscriber rewards, referral model, and ecosystem utility.",
+  alternates: { canonical: "/orgdiet-token" },
 };
 
 const tokenFacts = [

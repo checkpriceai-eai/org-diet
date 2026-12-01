@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Roadmap",
+  title: "Project Roadmap & Future Plans",
   description:
-    "Explore the Organic Diet roadmap for nutrition education, premium membership, community participation, partnerships, and future Web3 utilities.",
+    "View the Organic Diet roadmap for nutrition education, premium learning, community participation, strategic partnerships, and future platform utilities.",
+  alternates: { canonical: "/roadmap" },
 };
 
 const phases = [
