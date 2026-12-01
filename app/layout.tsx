@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { siteName, siteUrl } from "@/lib/site";
 import { Footer } from "./components/footer";
+import { NavigationProgress } from "./components/navigation-progress";
 import { Navbar } from "./components/navbar";
 import "./globals.css";
 
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <NavigationProgress />
         <Navbar />
         {children}
         <Footer />
