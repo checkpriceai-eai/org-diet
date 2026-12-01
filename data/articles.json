@@ -1,0 +1,218 @@
+[
+  {
+    "id": "article-balanced-plate",
+    "slug": "building-a-balanced-plate",
+    "title": "Building a balanced plate without making food complicated",
+    "excerpt": "A practical way to think about variety, proportion, and everyday nourishment.",
+    "category": "Balanced nutrition",
+    "format": "Article",
+    "readingTimeMinutes": 6,
+    "featured": true,
+    "featuredOrder": 1,
+    "status": "draft",
+    "publishedAt": null,
+    "updatedAt": "2026-12-01",
+    "author": {
+      "name": "Organic Diet Editorial Team",
+      "role": "Nutrition education"
+    },
+    "review": {
+      "medicallyReviewed": false,
+      "reviewer": null,
+      "status": "Professional review required before publication"
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85",
+      "alt": "A colourful balanced meal prepared with vegetables and whole-food ingredients",
+      "position": "center 50%"
+    },
+    "tags": ["balanced diet", "meal planning", "whole foods", "healthy eating"],
+    "seo": {
+      "title": "How to Build a Balanced Plate | Organic Diet",
+      "description": "A practical introduction to building varied, balanced meals without rigid food rules."
+    },
+    "introduction": "Balanced eating does not need to begin with perfect measurements or complicated rules. A useful plate starts with variety, enough food for your needs, and ingredients you can realistically access and enjoy.",
+    "sections": [
+      {
+        "heading": "Begin with variety",
+        "paragraphs": [
+          "Different foods provide different combinations of nutrients. Including several food groups across the day is usually more practical than expecting every meal to be perfect.",
+          "Colour can be a helpful visual prompt. It is not a nutrition score, but a varied plate of vegetables, fruits, grains, proteins, and healthy fats can encourage a broader range of foods."
+        ]
+      },
+      {
+        "heading": "Build around what is available",
+        "paragraphs": [
+          "A balanced meal can be made with fresh, frozen, dried, or minimally processed ingredients. Cost, culture, season, preparation time, and access all matter.",
+          "Choose a source of carbohydrates, add a protein-rich food, include vegetables or fruit where practical, and use fats and flavourings that make the meal satisfying."
+        ]
+      },
+      {
+        "heading": "Use proportion as a guide, not a rule",
+        "paragraphs": [
+          "Visual plate proportions can be a useful starting point, but individual needs vary. Activity, health conditions, age, appetite, culture, and personal goals can all change what is appropriate.",
+          "Pay attention to hunger, fullness, energy, and enjoyment instead of treating one diagram as a prescription."
+        ]
+      },
+      {
+        "heading": "Keep the routine realistic",
+        "paragraphs": [
+          "Repeatable meals are valuable. Keep a few flexible combinations that can change with the ingredients available to you.",
+          "Consistency grows from plans that work on ordinary days, not only from meals prepared under ideal conditions."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Aim for variety across the day rather than perfection at every meal.",
+      "Combine energy-giving foods, protein-rich foods, produce, and satisfying fats in ways that suit your context.",
+      "Treat plate proportions as flexible guidance.",
+      "Choose routines that are affordable, accessible, and repeatable."
+    ],
+    "references": [],
+    "disclaimer": "This article provides general nutrition education and does not replace advice from a qualified healthcare or nutrition professional."
+  },
+  {
+    "id": "article-whole-foods",
+    "slug": "choosing-whole-foods",
+    "title": "How to choose whole foods that work for your routine",
+    "excerpt": "Simple principles for selecting useful ingredients at the market and at home.",
+    "category": "Natural foods",
+    "format": "Article",
+    "readingTimeMinutes": 8,
+    "featured": true,
+    "featuredOrder": 2,
+    "status": "draft",
+    "publishedAt": null,
+    "updatedAt": "2026-12-01",
+    "author": {
+      "name": "Organic Diet Editorial Team",
+      "role": "Nutrition education"
+    },
+    "review": {
+      "medicallyReviewed": false,
+      "reviewer": null,
+      "status": "Professional review required before publication"
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1400&q=85",
+      "alt": "An assortment of fresh vegetables arranged on a market table",
+      "position": "center 55%"
+    },
+    "tags": ["whole foods", "food shopping", "natural foods", "meal preparation"],
+    "seo": {
+      "title": "Choosing Whole Foods for Everyday Life | Organic Diet",
+      "description": "Learn practical ways to select whole and minimally processed foods that fit your budget, schedule, and routine."
+    },
+    "introduction": "Whole foods can support a varied eating pattern, but choosing them should not require an expensive shopping list or hours in the kitchen. Start with foods that fit your culture, budget, storage, and available time.",
+    "sections": [
+      {
+        "heading": "Understand the useful distinction",
+        "paragraphs": [
+          "Whole foods are generally close to their original form. Minimally processed foods may be washed, frozen, dried, cut, fermented, or packaged while still remaining useful everyday ingredients.",
+          "Processing exists on a spectrum. The presence of packaging alone does not determine whether a food can contribute to a balanced diet."
+        ]
+      },
+      {
+        "heading": "Shop for flexible ingredients",
+        "paragraphs": [
+          "Prioritise foods that can work in several meals. Beans, lentils, eggs, grains, vegetables, fruit, nuts, seeds, and plain dairy or suitable alternatives can be combined in many ways.",
+          "A shorter list of flexible ingredients often creates less waste than buying specialised items for one recipe."
+        ]
+      },
+      {
+        "heading": "Use every storage option",
+        "paragraphs": [
+          "Fresh is not the only useful choice. Frozen vegetables, canned beans, dried grains, and preserved ingredients can improve convenience and reduce waste.",
+          "Compare labels when needed, especially where added sodium, sugar, or allergens are relevant to your personal needs."
+        ]
+      },
+      {
+        "heading": "Make preparation easier",
+        "paragraphs": [
+          "Wash, portion, or cook a few ingredients ahead when your schedule allows. Even one prepared grain, protein, or vegetable can make later meals simpler.",
+          "Convenience supports consistency. Choose preparation methods you can maintain rather than routines that depend on constant motivation."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Whole and minimally processed foods can both be useful.",
+      "Choose flexible ingredients that fit multiple meals.",
+      "Frozen, canned, dried, and fresh options can all support a practical routine.",
+      "Budget, culture, time, and access are legitimate parts of food choice."
+    ],
+    "references": [],
+    "disclaimer": "This article provides general nutrition education and does not replace advice from a qualified healthcare or nutrition professional."
+  },
+  {
+    "id": "article-healthy-routines",
+    "slug": "small-routines-lasting-wellbeing",
+    "title": "Small routines that support lasting wellbeing",
+    "excerpt": "Why consistent, realistic habits matter more than short-term perfection.",
+    "category": "Healthy habits",
+    "format": "Article",
+    "readingTimeMinutes": 5,
+    "featured": true,
+    "featuredOrder": 3,
+    "status": "draft",
+    "publishedAt": null,
+    "updatedAt": "2026-12-01",
+    "author": {
+      "name": "Organic Diet Editorial Team",
+      "role": "Wellness education"
+    },
+    "review": {
+      "medicallyReviewed": false,
+      "reviewer": null,
+      "status": "Professional review required before publication"
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=85",
+      "alt": "A person practising a calm outdoor wellness routine",
+      "position": "center 45%"
+    },
+    "tags": ["healthy habits", "wellbeing", "daily routine", "consistency"],
+    "seo": {
+      "title": "Small Routines for Lasting Wellbeing | Organic Diet",
+      "description": "Explore realistic daily routines that can support nutrition, movement, rest, and long-term wellbeing."
+    },
+    "introduction": "Healthy living is often presented as a dramatic transformation. In practice, small actions repeated in a realistic environment are usually easier to maintain than an intense routine built for a perfect week.",
+    "sections": [
+      {
+        "heading": "Start with one useful action",
+        "paragraphs": [
+          "Choose a behaviour that is specific enough to repeat, such as adding fruit to breakfast, carrying water, preparing one ingredient, or taking a short walk.",
+          "A smaller action creates an opportunity to learn what fits your schedule before adding more."
+        ]
+      },
+      {
+        "heading": "Connect habits to existing routines",
+        "paragraphs": [
+          "New behaviours are easier to remember when they follow something that already happens. A regular meal, commute, shopping trip, or evening routine can serve as a prompt.",
+          "Keep the cue simple and make the next action easy to begin."
+        ]
+      },
+      {
+        "heading": "Plan for imperfect days",
+        "paragraphs": [
+          "A sustainable routine needs a smaller version for busy, stressful, or low-energy days. Doing something modest can preserve continuity without turning health into another source of pressure.",
+          "Missing a day is information, not failure. Adjust the environment or expectation and begin again."
+        ]
+      },
+      {
+        "heading": "Review what is actually helping",
+        "paragraphs": [
+          "Notice whether a routine supports energy, mood, appetite, sleep, or daily function. Keep what is useful and change what is not.",
+          "Health needs vary. Seek qualified support when symptoms, medical conditions, eating concerns, or major dietary changes are involved."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Begin with one small and specific action.",
+      "Attach new habits to routines that already exist.",
+      "Create a simpler version for difficult days.",
+      "Review and adjust instead of pursuing perfection."
+    ],
+    "references": [],
+    "disclaimer": "This article provides general wellness education and does not replace advice from a qualified healthcare or nutrition professional."
+  }
+]
