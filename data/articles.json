@@ -6,7 +6,7 @@
     "excerpt": "A practical way to think about variety, proportion, and everyday nourishment.",
     "category": "Balanced nutrition",
     "format": "Article",
-    "readingTimeMinutes": 6,
+    "readingTimeMinutes": 9,
     "featured": true,
     "featuredOrder": 1,
     "status": "draft",
@@ -22,7 +22,7 @@
       "status": "Professional review required before publication"
     },
     "image": {
-      "src": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85",
+      "src": "/images/article-balanced-plate.jpg",
       "alt": "A colourful balanced meal prepared with vegetables and whole-food ingredients",
       "position": "center 50%"
     },
@@ -60,6 +60,14 @@
           "Repeatable meals are valuable. Keep a few flexible combinations that can change with the ingredients available to you.",
           "Consistency grows from plans that work on ordinary days, not only from meals prepared under ideal conditions."
         ]
+      },
+      {
+        "heading": "Turn the idea into an everyday meal",
+        "paragraphs": [
+          "Start with a familiar staple such as rice, yam, cassava, maize, bread, or another grain or root. Add a protein source such as beans, lentils, eggs, fish, poultry, tofu, dairy, nuts, or seeds, then include vegetables or fruit in a form you enjoy. A sauce, oil, avocado, nuts, or seeds can add flavour and satisfying fat.",
+          "The same pattern can look completely different across cultures and budgets. A bean and vegetable stew with a staple food, a grain bowl with fish and greens, or eggs with bread and fruit can each offer useful variety. The goal is not to make every plate identical; it is to create a flexible structure that helps you notice what may be missing.",
+          "If you live with diabetes, kidney disease, food allergies, digestive symptoms, pregnancy-related needs, or another condition that affects food choices, ask a qualified clinician or registered nutrition professional to adapt general plate guidance to you."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -68,7 +76,18 @@
       "Treat plate proportions as flexible guidance.",
       "Choose routines that are affordable, accessible, and repeatable."
     ],
-    "references": [],
+    "references": [
+      {
+        "publisher": "World Health Organization",
+        "title": "Healthy diet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+      },
+      {
+        "publisher": "Food and Agriculture Organization of the United Nations",
+        "title": "Food-based dietary guidelines — Ghana",
+        "url": "https://www.fao.org/nutrition/education/food-dietary-guidelines/regions/ghana/en/"
+      }
+    ],
     "disclaimer": "This article provides general nutrition education and does not replace advice from a qualified healthcare or nutrition professional."
   },
   {
@@ -78,7 +97,7 @@
     "excerpt": "Simple principles for selecting useful ingredients at the market and at home.",
     "category": "Natural foods",
     "format": "Article",
-    "readingTimeMinutes": 8,
+    "readingTimeMinutes": 10,
     "featured": true,
     "featuredOrder": 2,
     "status": "draft",
@@ -94,7 +113,7 @@
       "status": "Professional review required before publication"
     },
     "image": {
-      "src": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1400&q=85",
+      "src": "/images/article-whole-foods.jpg",
       "alt": "An assortment of fresh vegetables arranged on a market table",
       "position": "center 55%"
     },
@@ -132,6 +151,14 @@
           "Wash, portion, or cook a few ingredients ahead when your schedule allows. Even one prepared grain, protein, or vegetable can make later meals simpler.",
           "Convenience supports consistency. Choose preparation methods you can maintain rather than routines that depend on constant motivation."
         ]
+      },
+      {
+        "heading": "Read labels without judging the whole food",
+        "paragraphs": [
+          "A label is a comparison tool, not a verdict. When choosing between similar packaged foods, compare the serving size first, then look at nutrients that matter for your circumstances. Ingredients are listed by weight, which can help you understand what makes up most of the product.",
+          "Some processing improves safety, shelf life, convenience, or nutrition. Pasteurised milk, frozen vegetables, canned fish, fortified grains, and plain yoghurt are processed, yet they can still fit comfortably into a nourishing pattern. It is more useful to consider the overall food, how often you eat it, and what else is in your diet than to rely on one label or category.",
+          "Build a small pantry around ingredients you reliably use. Store dry staples in sealed containers, rotate older products forward, freeze portions before they spoil, and plan one flexible meal for leftover vegetables or proteins. These habits can reduce waste as well as cost."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -140,7 +167,18 @@
       "Frozen, canned, dried, and fresh options can all support a practical routine.",
       "Budget, culture, time, and access are legitimate parts of food choice."
     ],
-    "references": [],
+    "references": [
+      {
+        "publisher": "World Health Organization",
+        "title": "Healthy diet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+      },
+      {
+        "publisher": "Food and Agriculture Organization of the United Nations",
+        "title": "Food-based dietary guidelines — South Africa",
+        "url": "https://www.fao.org/nutrition/education/dietary-guidelines/regions/south-africa/en/"
+      }
+    ],
     "disclaimer": "This article provides general nutrition education and does not replace advice from a qualified healthcare or nutrition professional."
   },
   {
@@ -150,7 +188,7 @@
     "excerpt": "Why consistent, realistic habits matter more than short-term perfection.",
     "category": "Healthy habits",
     "format": "Article",
-    "readingTimeMinutes": 5,
+    "readingTimeMinutes": 8,
     "featured": true,
     "featuredOrder": 3,
     "status": "draft",
@@ -166,7 +204,7 @@
       "status": "Professional review required before publication"
     },
     "image": {
-      "src": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=85",
+      "src": "/images/article-healthy-routines.jpg",
       "alt": "A person practising a calm outdoor wellness routine",
       "position": "center 45%"
     },
@@ -204,6 +242,14 @@
           "Notice whether a routine supports energy, mood, appetite, sleep, or daily function. Keep what is useful and change what is not.",
           "Health needs vary. Seek qualified support when symptoms, medical conditions, eating concerns, or major dietary changes are involved."
         ]
+      },
+      {
+        "heading": "Design the environment, not just the goal",
+        "paragraphs": [
+          "Make the action you want easier to see and begin. Put fruit where it is visible, keep a water bottle ready, place walking shoes near the door, or schedule a preparation block in your calendar. Small environmental cues reduce the number of decisions required when attention or energy is limited.",
+          "Use a simple check-in rather than an all-or-nothing streak. At the end of a week, ask what happened, what got in the way, and what the smallest workable version would be next week. Problem-solving and specific, realistic goals are established behaviour-change tools; the aim is to learn and adjust, not to create another standard of perfection.",
+          "Wellbeing is broader than food. Regular movement, sufficient sleep, social connection, stress support, and appropriate healthcare all matter. If a routine causes pain, distress, obsessive behaviour, persistent fatigue, or worsening symptoms, pause and seek individual guidance."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -212,7 +258,23 @@
       "Create a simpler version for difficult days.",
       "Review and adjust instead of pursuing perfection."
     ],
-    "references": [],
+    "references": [
+      {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "Strategies for individual supports",
+        "url": "https://www.cdc.gov/physical-activity/php/strategies/individual-supports.html"
+      },
+      {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "Steps for getting started with physical activity",
+        "url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
+      },
+      {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "About sleep",
+        "url": "https://www.cdc.gov/sleep/about/"
+      }
+    ],
     "disclaimer": "This article provides general wellness education and does not replace advice from a qualified healthcare or nutrition professional."
   }
 ]

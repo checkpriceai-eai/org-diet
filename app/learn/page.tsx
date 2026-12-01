@@ -4,9 +4,10 @@ import articles from "@/data/articles.json";
 import { LearnLibrary, type ArticlePreview } from "../components/learn-library";
 
 export const metadata: Metadata = {
-  title: "Learn",
+  title: "Nutrition & Healthy Living Articles",
   description:
-    "Explore practical, evidence-informed articles about balanced nutrition, natural foods, and healthier everyday habits.",
+    "Read practical nutrition articles about balanced meals, whole foods, meal planning, movement, sleep, and sustainable habits for everyday wellbeing.",
+  alternates: { canonical: "/learn" },
 };
 
 function ArrowUpRight() {
