@@ -55,3 +55,50 @@ button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
+
+.navigation-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 9999;
+  width: 100%;
+  height: 4px;
+  pointer-events: none;
+  background: var(--accent);
+  box-shadow: none;
+  filter: none;
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform, opacity;
+}
+
+.navigation-progress--loading {
+  opacity: 1;
+  animation: navigation-progress 1s cubic-bezier(0.1, 0.65, 0.2, 1) forwards;
+}
+
+.navigation-progress--complete {
+  transform: scaleX(1);
+  opacity: 0;
+  transition:
+    transform 180ms ease-out,
+    opacity 180ms ease-out 120ms;
+}
+
+@keyframes navigation-progress {
+  0% { transform: scaleX(0.02); }
+  18% { transform: scaleX(0.32); }
+  42% { transform: scaleX(0.58); }
+  72% { transform: scaleX(0.8); }
+  100% { transform: scaleX(0.94); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation-progress--loading {
+    animation-duration: 1ms;
+  }
+
+  .navigation-progress--complete {
+    transition-duration: 1ms;
+  }
+}
